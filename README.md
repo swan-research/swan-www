@@ -12,6 +12,7 @@ This repository contains the source code for the Swan Research website, built wi
 
 - `index.html` - Main website
 - `styles.css` - Styling
+- `script.js` - Minimal header, scroll reveal, and email copy interactions
 - `public/` - Static assets (images, etc.)
 
 ### Development
