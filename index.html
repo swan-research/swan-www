@@ -4,197 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Swan Research</title>
-    <meta name="description" content="Swan Research is a research and development firm creating quantitative algorithms and open-source tools for computational finance.">
+    <meta name="description" content="Swan Research.">
     <meta name="theme-color" content="#ffffff">
     <meta name="color-scheme" content="light">
 
     <!-- Open Graph / Social -->
     <meta property="og:title" content="Swan Research">
-    <meta property="og:description" content="Quantitative algorithms and open-source tools for computational finance.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="./public/images/og_banner.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Swan Research">
-    <meta name="twitter:description" content="Quantitative algorithms and open-source tools for computational finance.">
     <meta name="twitter:image" content="./public/images/og_banner.png">
 
-    <!-- Icons -->
+    <!-- Icons (circular emblem) -->
     <link rel="icon" type="image/png" sizes="64x64" href="./public/images/favicon.png">
     <link rel="apple-touch-icon" sizes="180x180" href="./public/images/apple-touch-icon.png">
 
-    <!-- Typography -->
+    <!-- Minimal UI Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
-    <script>document.documentElement.classList.add('js-ready');</script>
 </head>
-<body id="top">
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header" id="site-header">
-        <div class="header-inner">
-            <a href="#top" class="brand-link" id="brand-home-link" aria-label="Swan Research home">
-                <img
-                    src="./public/images/swan_logo.png"
-                    alt=""
-                    width="512"
-                    height="512"
-                    class="brand-mark"
-                    decoding="async"
-                >
-                <span class="brand-wordmark" aria-hidden="true">Swan Research</span>
-            </a>
-
-            <nav aria-label="Primary navigation">
-                <ul class="nav-list">
-                    <li><a href="#about" id="nav-about">About</a></li>
-                    <li><a href="#focus" id="nav-focus">Focus</a></li>
-                    <li><a href="#contact" id="nav-contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <main id="main">
-        <!-- Hero -->
-        <section class="hero" aria-label="Introduction">
-            <div class="hero-inner">
-                <h1 class="hero-banner">
-                    <img
-                        src="./public/images/swan_banner.png"
-                        alt="Swan Research"
-                        width="1593"
-                        height="374"
-                        class="banner-img"
-                        fetchpriority="high"
-                        decoding="async"
-                    >
-                </h1>
-
-                <div class="hero-rule" aria-hidden="true"></div>
-
-                <p class="hero-tagline">
-                    Quantitative algorithms and open&#8209;source tools for computational finance.
-                </p>
-
-                <div class="hero-links">
-                    <a href="#about" class="text-link" id="hero-explore-link">Overview</a>
-                    <span class="link-sep" aria-hidden="true">&middot;</span>
-                    <a
-                        href="https://github.com/swan-research"
-                        class="text-link"
-                        id="hero-github-link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >GitHub<span class="ext-arrow" aria-hidden="true">&thinsp;&#8599;</span></a>
-                </div>
-            </div>
-
-            <a href="#about" class="scroll-cue" id="hero-scroll-cue" aria-label="Scroll to About section">
-                <span class="scroll-cue-line" aria-hidden="true"></span>
-            </a>
-        </section>
-
-        <!-- About -->
-        <section id="about" class="folio-section reveal" aria-labelledby="about-heading">
-            <div class="folio-grid">
-                <div class="folio-label-col">
-                    <h2 id="about-heading" class="section-label">About</h2>
-                </div>
-                <div class="folio-content-col">
-                    <p class="lead-prose">
-                        Swan Research is a research and development firm that develops quantitative algorithms and open-source tools for computational finance.
-                    </p>
-                    <p class="body-prose">
-                        We focus on rigorous research methods and provide accessible frameworks for algorithmic development.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Focus -->
-        <section id="focus" class="folio-section reveal" aria-labelledby="focus-heading">
-            <div class="folio-grid">
-                <div class="folio-label-col">
-                    <h2 id="focus-heading" class="section-label">Focus</h2>
-                </div>
-                <div class="folio-content-col">
-                    <div class="ledger">
-                        <article class="ledger-row">
-                            <h3 class="ledger-title">Research</h3>
-                            <p class="ledger-desc">
-                                We develop quantitative methods and mathematical models for computational finance.
-                            </p>
-                        </article>
-                        <article class="ledger-row">
-                            <h3 class="ledger-title">Tools</h3>
-                            <p class="ledger-desc">
-                                We provide open-source software libraries and frameworks for researchers and developers.
-                            </p>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="folio-section reveal" aria-labelledby="contact-heading">
-            <div class="folio-grid">
-                <div class="folio-label-col">
-                    <h2 id="contact-heading" class="section-label">Contact</h2>
-                </div>
-                <div class="folio-content-col">
-                    <p class="body-prose contact-intro">
-                        Connect with our team to explore research opportunities and developer partnerships.
-                    </p>
-                    <div class="contact-action">
-                        <a href="mailto:research@swan-research.io" class="email-link" id="contact-email-link">
-                            research@swan-research.io
-                        </a>
-                        <button
-                            type="button"
-                            class="copy-btn"
-                            id="copy-email-btn"
-                            data-copy="research@swan-research.io"
-                            aria-label="Copy email address"
-                        >
-                            Copy
-                        </button>
-                        <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
-                    </div>
-                </div>
-            </div>
-        </section>
+<body>
+    <main class="stage">
+        <h1 class="mark">
+            <img
+                src="./public/images/swan_banner.png"
+                alt="Swan Research"
+                width="1593"
+                height="374"
+                class="banner"
+                fetchpriority="high"
+                decoding="async"
+            >
+        </h1>
     </main>
 
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <div class="footer-brand">
-                <img
-                    src="./public/images/swan_logo.png"
-                    alt=""
-                    width="512"
-                    height="512"
-                    class="footer-mark"
-                    loading="lazy"
-                    decoding="async"
-                >
-                <p class="footer-copy">&copy; 2026 Swan Research</p>
-            </div>
-            <div class="footer-links">
-                <a
-                    href="https://github.com/swan-research"
-                    id="footer-github-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >GitHub</a>
-                <a href="#top" id="footer-top-link">Top &#8593;</a>
-            </div>
-        </div>
+    <footer class="colophon">
+        <span class="colophon-copy">&copy; 2026 Swan Research</span>
+        <nav class="colophon-links" aria-label="Links">
+            <a
+                href="https://github.com/swan-research"
+                id="github-link"
+                target="_blank"
+                rel="noopener noreferrer"
+            >GitHub</a>
+            <a href="mailto:research@swan-research.io" id="email-link">research@swan-research.io</a>
+        </nav>
     </footer>
-
-    <script src="script.js" defer></script>
 </body>
 </html>
