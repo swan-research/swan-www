@@ -1,4 +1,5 @@
 # Swan Research
+<img width="2000" height="750" alt="image" src="https://github.com/user-attachments/assets/e6916623-324d-43d4-a48a-6dcd0ddb87fa" />
 
 Minimal single-page website for Swan Research.
 
